@@ -1,0 +1,37 @@
+{
+  "appId": "com.boaitcm.metaadsmonitorpro",
+  "productName": "META ADS MONITOR PRO",
+  "directories": {
+    "output": "release"
+  },
+  "asar": false,
+  "files": [
+    "dist/**/*",
+    "server.js",
+    "electron/**/*",
+    "public/favicon.ico",
+    "package.json",
+    "!.env*"
+  ],
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "win": {
+    "icon": "public/favicon.ico",
+    "target": [
+      "portable",
+      "nsis"
+    ]
+  },
+  "portable": {
+    "artifactName": "META-ADS-MONITOR-PRO-Portable.exe"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "META ADS MONITOR PRO",
+    "artifactName": "META-ADS-MONITOR-PRO-Setup.exe"
+  }
+}
